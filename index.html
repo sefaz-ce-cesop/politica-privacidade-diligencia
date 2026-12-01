@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Segurança e Privacidade — Aplicativo Diligência | SEFAZ-CE</title>
+  <style>
+    :root {
+      --primary: #007a3d;
+      --primary-dark: #005c2d;
+      --slate: #2c3e50;
+      --text: #333333;
+      --muted: #5a6772;
+      --bg: #f4f6f8;
+      --surface: #ffffff;
+      --border: #dce1e6;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      font-size: 16px;
+    }
+
+    header {
+      background-color: var(--surface);
+      border-bottom: 4px solid var(--primary);
+      padding: 2rem 1.5rem;
+      text-align: center;
+    }
+
+    .header-inner {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .gov-label {
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--primary);
+      margin-bottom: 0.5rem;
+    }
+
+    header h1 {
+      font-size: 1.75rem;
+      color: var(--slate);
+      margin-bottom: 0.35rem;
+      line-height: 1.3;
+    }
+
+    header .subtitle {
+      font-size: 1.1rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 2rem auto;
+      background-color: var(--surface);
+      padding: 2.5rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    }
+
+    .meta-box {
+      background-color: #f8faf9;
+      border-left: 4px solid var(--primary);
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 2rem;
+      border-radius: 0 6px 6px 0;
+      font-size: 0.95rem;
+    }
+
+    .meta-box p {
+      margin-bottom: 0.3rem;
+    }
+
+    .meta-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    h2 {
+      color: var(--slate);
+      font-size: 1.35rem;
+      margin-top: 2.25rem;
+      margin-bottom: 1rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h3 {
+      color: var(--primary-dark);
+      font-size: 1.1rem;
+      margin-top: 1.5rem;
+      margin-bottom: 0.75rem;
+    }
+
+    p {
+      margin-bottom: 1rem;
+      text-align: justify;
+    }
+
+    ul {
+      margin: 0.75rem 0 1.25rem 1.5rem;
+    }
+
+    li {
+      margin-bottom: 0.5rem;
+    }
+
+    .table-wrapper {
+      overflow-x: auto;
+      margin: 1.25rem 0 1.5rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.93rem;
+    }
+
+    th, td {
+      border: 1px solid var(--border);
+      padding: 0.75rem 0.9rem;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background-color: #eef3f0;
+      color: var(--slate);
+      font-weight: 600;
+    }
+
+    tr:nth-child(even) td {
+      background-color: #fafbfc;
+    }
+
+    .contact-card {
+      background-color: #f8faf9;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 1.25rem 1.5rem;
+      margin: 1rem 0 1.5rem;
+    }
+
+    .contact-card p {
+      margin-bottom: 0.4rem;
+      text-align: left;
+    }
+
+    .signatures {
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 2px solid var(--border);
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2rem;
+    }
+
+    .signature-block p {
+      margin-bottom: 0.2rem;
+      text-align: left;
+      font-size: 0.95rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      color: var(--muted);
+      font-size: 0.875rem;
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 640px) {
+      main {
+        margin: 1rem;
+        padding: 1.5rem 1.25rem;
+      }
+      header h1 {
+        font-size: 1.4rem;
+      }
+      p {
+        text-align: left;
+      }
+    }
+
+    @media print {
+      body {
+        background-color: #fff;
+      }
+      main {
+        box-shadow: none;
+        margin: 0;
+        padding: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <!-- Opcional: se subir o brasão/logo para o repositório, descomente a linha abaixo -->
+      <!-- <img src="logo-sefaz.png" alt="Governo do Estado do Ceará - Secretaria da Fazenda" style="max-height: 75px; margin-bottom: 1rem;"> -->
+      <div class="gov-label">Governo do Estado do Ceará &bull; Secretaria da Fazenda</div>
+      <h1>Política de Segurança e Privacidade dos Dados Fiscais e Pessoais</h1>
+      <div class="subtitle">Aplicativo Diligência — SEFAZ-CE</div>
+    </div>
+  </header>
+
+  <main>
+    <div class="meta-box">
+      <p><strong>Controlador:</strong> Secretaria da Fazenda do Estado do Ceará (SEFAZ-CE)</p>
+      <p><strong>Aplicativo:</strong> Diligência</p>
+      <p><strong>Versão desta política:</strong> 1.0</p>
+      <p><strong>Última atualização:</strong> 26 de agosto de 2026</p>
+      <p><strong>Vigência:</strong> a partir da data de publicação</p>
+    </div>
+
+    <h2>1. Introdução e escopo</h2>
+    <p>A Secretaria da Fazenda do Estado do Ceará (SEFAZ-CE) reconhece a importância de zelar pela privacidade e pela proteção dos dados fiscais e pessoais tratados em seus sistemas. Esta Política de Privacidade descreve, de forma específica, quais dados o aplicativo Diligência coleta, com que finalidade, com que fundamento legal, com quem são compartilhados, por quanto tempo são mantidos e quais são os direitos dos titulares.</p>
+    <p>Esta política observa a Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais – LGPD), em especial o regime de tratamento de dados pessoais pelo Poder Público (arts. 23 a 32), e complementa a Política de Privacidade geral do Portal SEFAZ, prevalecendo, quanto ao aplicativo Diligência, em caso de divergência.</p>
+    <p>Esta política aplica-se exclusivamente ao aplicativo móvel Diligência e aos serviços de retaguarda (API) que o sustentam. Não se aplica a outros aplicativos, sites ou serviços da SEFAZ-CE, que possuem políticas próprias.</p>
+
+    <h2>2. A quem se destina o aplicativo</h2>
+    <p>O Diligência é um aplicativo corporativo de uso funcional restrito, destinado a servidores da Secretaria da Fazenda do Estado do Ceará regularmente investidos em atribuições de fiscalização e de execução de diligências fiscais.</p>
+    <p>O acesso é concedido exclusivamente mediante credenciais corporativas da SEFAZ-CE (matrícula e senha), autenticadas no serviço de identidade institucional (SSO). O aplicativo não permite cadastro público, criação de conta pelo usuário, nem uso por cidadãos ou pelo público em geral. A instalação por pessoa não autorizada não confere qualquer acesso a dados.</p>
+
+    <h2>3. Definições</h2>
+    <p>Para os fins desta política, aplicam-se as seguintes definições:</p>
+    <ul>
+      <li><strong>Aplicativo:</strong> aplicativo móvel Diligência, distribuído para os sistemas operacionais Android.</li>
+      <li><strong>Usuário:</strong> servidor da SEFAZ-CE autenticado no aplicativo com credenciais corporativas.</li>
+      <li><strong>Diligência:</strong> procedimento fiscal registrado, executado e documentado por meio do aplicativo e do sistema web “Diligência”.</li>
+      <li><strong>Alvo da diligência:</strong> o contribuinte, o estabelecimento, o veículo, a carga, ou a pessoa objeto do procedimento fiscal.</li>
+      <li><strong>Dado pessoal, titular, tratamento, controlador, operador e Encarregado:</strong> conforme definidos no art. 5º da LGPD.</li>
+      <li><strong>Dado pessoal sensível:</strong> dado sobre origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato ou a organização de caráter religioso, filosófico ou político, dado referente à saúde ou à vida sexual, dado genético ou biométrico, quando vinculado a pessoa natural (art. 5º, II, da LGPD).</li>
+      <li><strong>Dispositivo:</strong> o telefone celular ou tablet, funcional ou pessoal, em que o aplicativo está instalado.</li>
+    </ul>
+
+    <h2>4. Controlador, Encarregado e canais de contato</h2>
+    <div class="contact-card">
+      <p><strong>Controlador:</strong> Secretaria da Fazenda do Estado do Ceará (SEFAZ-CE)</p>
+      <p><strong>Endereço:</strong> Rua Alberto Nepomuceno, 02. Centro. Fortaleza. Ceará.</p>
+      <p><strong>CNPJ:</strong> 07.954.597/0001-52</p>
+      <br>
+      <p><strong>Encarregado pelo Tratamento de Dados Pessoais (DPO), nos termos do art. 41 da LGPD:</strong></p>
+      <p><strong>Nome:</strong> Márcio Luiz Carlos de Morais</p>
+      <p><strong>E-mail:</strong> <a href="mailto:lgpd@sefaz.ce.gov.br">lgpd@sefaz.ce.gov.br</a></p>
+      <br>
+      <p><strong>Canal para exercício de direitos e dúvidas:</strong> Ouvidoria Fazendária da SEFAZ-CE</p>
+      <p><strong>Telefone:</strong> (85) 3108-0333</p>
+      <p><strong>E-mail:</strong> <a href="mailto:ouvidoria@sefaz.ce.gov.br">ouvidoria@sefaz.ce.gov.br</a></p>
+      <p><strong>Endereço físico:</strong> Av. Alberto Nepomuceno, 02, Centro, Fortaleza - CE (CEP 60055-000)</p>
+      <p><strong>Horário de atendimento:</strong> De segunda a sexta-feira, das 7h30 às 12h e das 13h30 às 17h.</p>
+    </div>
+
+    <h2>5. Dados que tratamos</h2>
+
+    <h3>5.1. Dados do usuário (servidor)</h3>
+    <p>Obtidos do serviço de identidade e do cadastro de servidores da SEFAZ-CE no momento da autenticação. Não são digitados pelo usuário no aplicativo, salvo a matrícula e a senha.</p>
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Dado</th>
+            <th>Origem</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Matrícula funcional</td>
+            <td>Informada no login</td>
+          </tr>
+          <tr>
+            <td>Senha corporativa</td>
+            <td>Informada no login; transmitida ao SSO, nunca armazenada pelo aplicativo</td>
+          </tr>
+          <tr>
+            <td>Nome completo e nome de guerra</td>
+            <td>Cadastro de servidores da SEFAZ-CE</td>
+          </tr>
+          <tr>
+            <td>Cargo e lotação (órgão local)</td>
+            <td>Cadastro de servidores da SEFAZ-CE</td>
+          </tr>
+          <tr>
+            <td>Tokens de sessão (JWT de acesso e de renovação)</td>
+            <td>Gerados pelo SSO</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>5.2. Trilha de auditoria</h3>
+    <p>Para atender a exigências de rastreabilidade e integridade do procedimento fiscal, o sistema registra, em cada criação ou alteração de registro:</p>
+    <ul>
+      <li>matrícula e nome do servidor responsável;</li>
+      <li>data e hora da criação e da última alteração;</li>
+      <li>histórico dos eventos principais ocorridos durante a diligência.</li>
+    </ul>
+    <p>Esses registros são inerentes à natureza do ato administrativo e não podem ser desabilitados pelo usuário.</p>
+
+    <h3>5.3. Dados do alvo da diligência</h3>
+    <p>O aplicativo exibe e permite complementar dados do alvo da diligência, oriundos dos sistemas cadastrais e fiscais da SEFAZ-CE:</p>
+    <ul>
+      <li>CNPJ, inscrição estadual, razão social, situação cadastral, data de início de atividades;</li>
+      <li>CNAE principal e secundário e informações de tributação;</li>
+      <li>Endereço do estabelecimento (tipo e nome do logradouro, número, complemento, bairro, município, UF e CEP);</li>
+      <li>Contatos (telefone principal e adicionais, e-mail) e contatos do contabilista responsável (telefone, e-mail e período de responsabilidade);</li>
+      <li>Objetivos, recomendações, informações complementares, anotações e respostas aos questionários da diligência;</li>
+      <li>Placas de veículos e semirreboques e seus respectivos dados como: modelo, ano, fabricante, capacidade de carga, proprietário, etc.;</li>
+      <li>Histórico de diligências, de autuações e de ações fiscais prévias;</li>
+      <li>Histórico de débitos inscritos e não inscritos na dívida ativa.</li>
+    </ul>
+    <p>Parte desses dados constitui informação protegida por sigilo fiscal, nos termos do art. 198 do Código Tributário Nacional (Lei nº 5.172/1966) e da Resolução SF nº 20, de 14 de março de 2012. Quando os contatos ou o endereço se referirem a pessoa natural (por exemplo, empresário individual ou contabilista responsável), tais informações constituem dado pessoal e recebem a proteção da LGPD.</p>
+
+    <h3>5.4. Conteúdo produzido em campo</h3>
+    <p>Durante a execução da diligência, o usuário pode anexar, sempre por ação deliberada e mediante permissão do sistema operacional:</p>
+    <ul>
+      <li>fotografias e vídeos, capturados pela câmera ou selecionados da galeria do dispositivo;</li>
+      <li>gravações de áudio, realizadas pelo microfone;</li>
+      <li>arquivos selecionados pelo usuário no dispositivo.</li>
+    </ul>
+    <p>Esse conteúdo pode conter dados pessoais de terceiros (imagem de pessoas, voz, documentos, placas, fachadas). O usuário é responsável por capturar apenas o estritamente necessário à instrução do procedimento fiscal, em observância ao princípio da necessidade (art. 6º, III, da LGPD).</p>
+    <p>Os anexos são transmitidos por canal criptografado e armazenados no repositório documental (ECM) da SEFAZ-CE, em infraestrutura sob controle da Secretaria, sendo referenciados por identificador único (hash).</p>
+
+    <h3>5.5. Dados técnicos e de diagnóstico</h3>
+    <p>O aplicativo utiliza uma ferramenta de monitoramento de erros, contratada pela SEFAZ-CE, para registrar falhas técnicas e permitir sua correção. São enviados:</p>
+    <ul>
+      <li>a matrícula funcional do usuário autenticado, como identificador da sessão para correlacionar o erro;</li>
+      <li>versão e número de compilação do aplicativo;</li>
+      <li>informações técnicas do dispositivo fornecidas pelo sistema operacional (modelo, fabricante, versão do sistema operacional, idioma);</li>
+      <li>o relatório técnico da falha (mensagem de erro e pilha de execução) e a tela ou função em que ocorreu;</li>
+      <li>amostra de 10% (dez por cento) das medições de desempenho.</li>
+    </ul>
+    <p>A coleta é deliberadamente restringida por configuração:</p>
+    <ul>
+      <li>O envio automático de dados pessoais pela ferramenta está desativado por configuração, de modo que o endereço IP do usuário não é registrado no evento;</li>
+      <li>O registro automático de trilha de navegação (breadcrumbs) está desativado;</li>
+      <li>O envio de registros gerais de log está desativado;</li>
+      <li>Apenas eventos de erro de um conjunto restrito e predefinido de operações técnicas são transmitidos (comunicação com a API, envio de anexos e compressão de imagem). Demais eventos permanecem no dispositivo;</li>
+      <li>Ao efetuar logout, o vínculo entre a sessão e a matrícula é removido da ferramenta.</li>
+    </ul>
+    <p>O aplicativo lê ainda a versão da API do Android para decidir quais permissões solicitar, e a versão do aplicativo para identificar a compilação. Não são coletados identificadores permanentes do dispositivo (como IMEI, número de série ou identificador de publicidade).</p>
+
+    <h3>5.6. O que o aplicativo não faz</h3>
+    <p>Declaramos expressamente que o aplicativo Diligência:</p>
+    <ul>
+      <li>Não acessa a agenda de contatos, mensagens SMS, registro de chamadas ou calendário;</li>
+      <li>Não varre, indexa ou envia o conteúdo da galeria de fotos — o acesso ocorre somente ao arquivo que o usuário seleciona;</li>
+      <li>Não coleta dados biométricos;</li>
+      <li>Não contém redes de publicidade, identificadores de anúncio ou rastreamento entre aplicativos;</li>
+      <li>Não coleta dados em segundo plano, quando o aplicativo está fechado;</li>
+      <li>Não gerencia, inspeciona, restringe ou apaga o dispositivo do usuário (não é uma solução de MDM);</li>
+      <li>Não vende, aluga, cede ou comercializa dados pessoais, sob nenhuma hipótese;</li>
+      <li>Não utiliza os dados para publicidade, marketing, envio de newsletter ou perfilamento comportamental;</li>
+      <li>Não utiliza cookies, por se tratar de aplicativo nativo.</li>
+    </ul>
+
+    <h2>6. Permissões do dispositivo</h2>
+    <p>O aplicativo solicita apenas as permissões abaixo, sempre no momento do uso da funcionalidade correspondente. A recusa de uma permissão impede apenas a função associada, e não o uso do restante do aplicativo.</p>
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Permissão</th>
+            <th>Finalidade</th>
+            <th>Quando é solicitada</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Internet</td>
+            <td>Comunicação com os servidores da SEFAZ-CE</td>
+            <td>Automática, necessária ao funcionamento</td>
+          </tr>
+          <tr>
+            <td>Câmera</td>
+            <td>Fotografar e gravar vídeos de evidências da diligência</td>
+            <td>Ao optar por capturar uma imagem ou um vídeo</td>
+          </tr>
+          <tr>
+            <td>Microfone</td>
+            <td>Gravar áudio como evidência da diligência</td>
+            <td>Ao optar por gravar um áudio</td>
+          </tr>
+          <tr>
+            <td>Armazenamento / Arquivos</td>
+            <td>Selecionar e anexar arquivos; salvar documentos gerados</td>
+            <td>Ao anexar um arquivo ou visualizar um documento</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>7. Finalidades e bases legais</h2>
+    <p>O tratamento é realizado por pessoa jurídica de direito público, no exercício de suas competências legais, com fundamento no art. 23 da LGPD.</p>
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Finalidade</th>
+            <th>Categorias de dados</th>
+            <th>Base legal (LGPD)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Autenticar e autorizar o servidor</td>
+            <td>Matrícula, senha, tokens, cargo, lotação</td>
+            <td>Art. 7º, II (obrigação legal) e III, c/c art. 23</td>
+          </tr>
+          <tr>
+            <td>Registrar, executar e documentar diligências fiscais</td>
+            <td>Dados do alvo, respostas, anotações, anexos</td>
+            <td>Art. 7º, II e III, c/c art. 23; art. 198 do CTN</td>
+          </tr>
+          <tr>
+            <td>Garantir rastreabilidade e integridade do ato administrativo (auditoria)</td>
+            <td>Matrícula, nome, data/hora, histórico</td>
+            <td>Art. 7º, II, c/c arts. 23 e 37</td>
+          </tr>
+          <tr>
+            <td>Assegurar a segurança do sistema e corrigir falhas</td>
+            <td>Dados técnicos, diagnóstico, matrícula</td>
+            <td>Art. 7º, II, c/c arts. 23, 46 e 47</td>
+          </tr>
+          <tr>
+            <td>Produzir relatórios e documentos fiscais (TOAF/TAD)</td>
+            <td>Dados do alvo e da diligência</td>
+            <td>Art. 7º, II e III, c/c art. 23</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Tratando-se de tratamento necessário ao cumprimento de obrigação legal e à execução de competências públicas, o tratamento não depende de consentimento do titular (art. 7º, §§ 3º e 4º, e art. 23 da LGPD). Nos termos do art. 11, II, “a” e “b”, eventuais dados sensíveis que venham a constar de evidências são tratados apenas quando indispensáveis ao cumprimento de obrigação legal ou à execução de política pública.</p>
+
+    <h2>8. Compartilhamento de dados</h2>
+    <p>Os dados tratados no aplicativo poderão ser compartilhados apenas nas seguintes hipóteses:</p>
+    <ul>
+      <li>Internamente, com unidades, servidores e terceirizados da SEFAZ-CE, estritamente na medida de suas atribuições funcionais e mediante controle de acesso;</li>
+      <li>Com operadores contratados que atuem sob instrução e em nome da SEFAZ-CE, vinculados a obrigações contratuais de confidencialidade e segurança (item 5.5);</li>
+      <li>Com autoridades administrativas e judiciais, mediante requisição legal ou em cumprimento de obrigação legal, regulatória ou de decisão judicial;</li>
+      <li>Com órgãos de controle (Tribunal de Contas, Ministério Público, controladoria), no exercício de suas competências.</li>
+    </ul>
+    <p>Não há compartilhamento de dados para fins comerciais, publicitários ou de qualquer natureza estranha às finalidades declaradas nesta política. O acesso a informações protegidas por sigilo fiscal observa a Resolução SF nº 20/2012 e o art. 198 do CTN.</p>
+
+    <h2>9. Uso em dispositivo pessoal e separação de dados</h2>
+    <p>Reconhecendo que o aplicativo pode ser instalado em telefone pessoal do servidor, a SEFAZ-CE adota as seguintes salvaguardas:</p>
+    <ul>
+      <li>Os dados corporativos residem no espaço isolado do aplicativo (sandbox), inacessível a outros aplicativos do dispositivo;</li>
+      <li>Os tokens de sessão são gravados em armazenamento seguro do sistema operacional (Android Keystore), protegido por criptografia do próprio sistema;</li>
+      <li>A senha corporativa não é armazenada no dispositivo, em nenhum formato;</li>
+      <li>Fotos, vídeos e áudios capturados pelo aplicativo são gravados em área temporária privativa do aplicativo e enviados ao repositório da SEFAZ-CE, não sendo adicionados à galeria pessoal do usuário;</li>
+      <li>Ao efetuar logout, os tokens de sessão são apagados do dispositivo;</li>
+      <li>Ao desinstalar o aplicativo, o sistema operacional remove os dados locais a ele associados;</li>
+      <li>A SEFAZ-CE não acessa, não inspeciona, não monitora e não apaga remotamente o conteúdo pessoal do dispositivo, tampouco outros aplicativos, vídeos, fotos, áudios e mensagens ou a localização do servidor.</li>
+    </ul>
+    <p><strong>Recomendações de segurança ao usuário servidor, como boa prática de uso corporativo em dispositivo pessoal:</strong></p>
+    <ul>
+      <li>Manter o bloqueio de tela ativo, com senha, PIN ou biometria;</li>
+      <li>Manter o sistema operacional e o aplicativo atualizados;</li>
+      <li>Não utilizar o aplicativo em dispositivos com root ou jailbreak;</li>
+      <li>Efetuar logout do aplicativo, desinstalar o app e remover a conta de e-mail da SEFAZ do celular ao trocar, emprestar, vender ou descartar o aparelho;</li>
+      <li>Excluir das pastas e da lixeira arquivos baixados do app, como por exemplo: PDF de documentos, imagens, vídeos ou áudios;</li>
+      <li>Não compartilhar suas credenciais corporativas;</li>
+      <li>Não copiar evidências de diligência para a galeria pessoal, serviços de nuvem particulares ou aplicativos de mensagens;</li>
+      <li>Comunicar imediatamente à SEFAZ-CE, por meio de Assyst, a perda ou o furto do dispositivo, utilizando o seguinte caminho: <em>Segurança da Informação &gt; Comunicar suspeita de incidente de segurança da informação</em>.</li>
+    </ul>
+
+    <h2>10. Segurança da informação</h2>
+    <p>A SEFAZ-CE adota medidas técnicas e administrativas aptas a proteger os dados pessoais de acessos não autorizados e de situações acidentais ou ilícitas de destruição, perda, alteração, comunicação ou difusão, nos termos dos arts. 46 a 49 da LGPD, entre elas:</p>
+    <ul>
+      <li>Autenticação centralizada por SSO institucional, com sessão de duração limitada e renovação controlada por token;</li>
+      <li>Comunicação entre o aplicativo e os servidores exclusivamente por canal criptografado (HTTPS/TLS);</li>
+      <li>Controle de acesso baseado em perfil, restringindo cada servidor às diligências de sua competência;</li>
+      <li>Trilha de auditoria de criação e alteração de todos os registros;</li>
+      <li>Armazenamento de anexos em repositório documental corporativo com controle de acesso;</li>
+      <li>Observância da Resolução SF nº 20/2012, que dispõe sobre o acesso a informações protegidas por sigilo fiscal em sistemas informatizados.</li>
+    </ul>
+    <p>A SEFAZ-CE avalia periodicamente os riscos do tratamento realizado pelo aplicativo e, quando determinado pela ANPD, elabora Relatório de Impacto à Proteção de Dados Pessoais (RIPD), nos termos dos arts. 5º, XVII, e 38 da LGPD.</p>
+    <p>Na ocorrência de incidente de segurança envolvendo dados pessoais que possa acarretar risco ou dano relevante aos titulares, a SEFAZ-CE adotará as providências previstas no art. 48 da LGPD e na regulamentação expedida pela Autoridade Nacional de Proteção de Dados – ANPD, inclusive quanto à avaliação, registro e, quando cabível, comunicação à ANPD e aos titulares afetados.</p>
+
+    <h2>11. Retenção e eliminação</h2>
+    <p>Os dados relativos às diligências, aos alvos, aos anexos e às trilhas de auditoria constituem documentos, peças ou metadados integrantes do respectivo processo administrativo tributário e submetem-se à temporalidade e à destinação atribuídas ao processo na Tabela de Temporalidade de Documentos da SEFAZ-CE, instituída pela Instrução Normativa SEFAZ nº 62, de 31 de maio de 2023. O prazo de guarda será contado a partir do arquivamento do processo, observado o Anexo II do referido instrumento, sem prejuízo de sua conservação por período superior enquanto subsistirem interesse fiscal, administrativo, judicial, probatório ou determinação de guarda permanente. A eliminação dependerá do cumprimento dos procedimentos arquivísticos e da autorização da Comissão Permanente de Avaliação de Documentos.</p>
+    <p>Findos os prazos legais e não havendo hipótese de conservação prevista no art. 16 da LGPD, os dados são eliminados ou anonimizados.</p>
+    <p>Os dados de diagnóstico (item 5.5) são coletados por meio da ferramenta Sentry e retidos pelo prazo de 15 dias, conforme política de retenção do plano contratado, sendo eliminados automaticamente ao término desse período.</p>
+    <p>Os tokens de sessão têm validade curta e são eliminados do dispositivo no logout ou na desinstalação.</p>
+
+    <h2>12. Direitos dos titulares</h2>
+    <p>Nos termos dos arts. 18 e 20 da LGPD, o titular de dados pessoais pode requerer à SEFAZ-CE:</p>
+    <ul>
+      <li>A confirmação da existência de tratamento;</li>
+      <li>O acesso aos dados;</li>
+      <li>A correção de dados incompletos, inexatos ou desatualizados;</li>
+      <li>A anonimização, o bloqueio ou a eliminação de dados desnecessários, excessivos ou tratados em desconformidade com a LGPD;</li>
+      <li>A portabilidade dos dados, nos termos da regulamentação;</li>
+      <li>A informação sobre as entidades públicas e privadas com as quais houve uso compartilhado;</li>
+      <li>A revisão de decisões tomadas unicamente com base em tratamento automatizado que afetem seus interesses, quando aplicável (art. 20 da LGPD) — o aplicativo Diligência não toma decisões automatizadas sobre o alvo da diligência ou sobre o usuário;</li>
+      <li>A oposição a tratamento realizado com fundamento em hipótese de dispensa de consentimento, em caso de descumprimento da LGPD (art. 18, § 2º).</li>
+    </ul>
+    <p>As solicitações devem ser dirigidas ao Encarregado ou à Ouvidoria Fazendária (item 4), e serão respondidas nos prazos legais.</p>
+    <p><strong>Limites aplicáveis.</strong> Por se tratar de dados vinculados ao exercício do poder de polícia tributária e ao processo administrativo fiscal, o exercício de determinados direitos — em especial a eliminação e a oposição — pode ser legitimamente restringido, quando o tratamento decorrer de obrigação legal, do exercício regular de competências públicas, da preservação da prova e do interesse público (arts. 16, 18, § 4º, 23 e 26 da LGPD). Nessas hipóteses, a SEFAZ-CE informará ao titular, de forma fundamentada, a razão da negativa. É assegurada ao titular a possibilidade de petição à ANPD (art. 18, § 1º).</p>
+
+    <h2>13. Conta de acesso e exclusão</h2>
+    <p>O aplicativo não cria contas próprias. O acesso decorre exclusivamente do vínculo funcional do servidor com a SEFAZ-CE e é gerido no diretório corporativo de identidade.</p>
+    <p>A revogação do acesso ocorre automaticamente com a cessação do vínculo funcional ou da atribuição de fiscalização, ou por ato administrativo.</p>
+    <p>Não há, portanto, funcionalidade de “excluir minha conta” no aplicativo, uma vez que a conta é institucional e sua exclusão implicaria a supressão de registros de auditoria de atos administrativos, vedada pela legislação arquivística e fiscal.</p>
+    <p>Solicitações relativas à conta funcional devem ser encaminhadas por meio dos canais internos da SEFAZ-CE ou ao Encarregado (item 4).</p>
+
+    <h2>14. Tratamento de dados de crianças e adolescentes</h2>
+    <p>O aplicativo destina-se exclusivamente a servidores públicos maiores de 18 anos e não coleta, de forma intencional, dados de crianças ou adolescentes na qualidade de usuários.</p>
+    <p>Caso, no curso de uma diligência fiscal, evidências capturadas venham a conter dados de criança ou adolescente, o tratamento observará o melhor interesse do menor, nos termos do art. 14 da LGPD, restringindo-se ao estritamente necessário à instrução do procedimento e submetendo-se às mesmas garantias de sigilo e segurança previstas nesta política.</p>
+
+    <h2>15. Verificação e Alterações desta política</h2>
+    <p>Esta política pode ser acessada a partir do próprio aplicativo e poderá ser atualizada a qualquer tempo, em razão de alterações legislativas, regulatórias, técnicas ou de funcionalidades do aplicativo.</p>
+    <p>A versão vigente estará sempre disponível em endereço do ambiente virtual interno da SEFAZ-CE. Alterações materiais — como a inclusão de nova categoria de dado, nova finalidade ou nova hipótese de compartilhamento — serão comunicadas aos usuários por meio do próprio aplicativo ou dos canais institucionais, com antecedência razoável.</p>
+    <p>O número da versão e a data da última atualização constam do cabeçalho deste documento.</p>
+
+    <h2>16. Legislação aplicável e foro</h2>
+    <p>Esta política é regida pela legislação brasileira, em especial pela Lei nº 13.709/2018 (LGPD), pela Lei nº 12.527/2011 (Lei de Acesso à Informação), pela Lei nº 5.172/1966 (Código Tributário Nacional) e pela Resolução SF nº 20, de 14 de março de 2012.</p>
+    <p>Fica eleito o foro da Comarca de Fortaleza, Estado do Ceará, para dirimir controvérsias decorrentes desta política, com renúncia a qualquer outro, por mais privilegiado que seja.</p>
+
+    <div class="signatures">
+      <div class="signature-block">
+        <p><em>De acordo,</em></p>
+        <p><strong>Normel Andrei de Oliveira</strong></p>
+        <p>Orientador da CEGOT</p>
+        <p>Matrícula: 80033435</p>
+      </div>
+      <div class="signature-block">
+        <p><em>&nbsp;</em></p>
+        <p><strong>Márcio Luiz Carlos de Morais</strong></p>
+        <p>D.P.O (Encarregado pelo Tratamento de Dados Pessoais)</p>
+        <p>Matrícula: 49757611</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>Secretaria da Fazenda do Estado do Ceará — SEFAZ-CE</p>
+    <p>Dúvidas sobre esta política: Encarregado pelo Tratamento de Dados Pessoais / Ouvidoria Fazendária (item 4).</p>
+  </footer>
+
+</body>
+</html>
